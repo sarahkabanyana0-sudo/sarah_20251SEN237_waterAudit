@@ -1,0 +1,551 @@
+record_id,meter_code,district_name,zone_name,reading_date,audit_date,consumption_m3,estimated_loss_rwf,severity_level,audit_status,inspector_code,inspector_role,remedial_action,raw_notes
+REC-0001,MTR-125,Gasabo,Kimironko,2026-10-11,2026-10-11,388.12,142229,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-125 in Gasabo
+REC-0002,MTR-110,Nyarugenge,Nyamirambo,2026-10-19,2026-10-22,322.79,104914,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-110 in Nyarugenge
+REC-0003,MTR-139,Kicukiro,Niboye,2026-11-02,2026-11-04,132.01,16025,MINOR,COMPLETED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-139 in Kicukiro
+REC-0004,MTR-146,Nyarugenge,Nyamirambo,2026-10-09,2026-10-09,419.18,156726,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-146 in Nyarugenge
+REC-0005,MTR-118,Gasabo,Remera,2026-10-23,2026-10-28,14.56,1277,MINOR,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-118 in Gasabo
+REC-0006,MTR-115,Nyarugenge,Muhima,2026-10-13,2026-10-17,321.34,102605,CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-115 in Nyarugenge
+REC-0007,MTR-118,Kicukiro,Gikondo,2026-10-19,2026-10-24,177.26,28764,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-118 in Kicukiro ; verify pressure
+REC-0008,MTR-117,Nyarugenge,Muhima,2026-10-21,2026-10-23,55.68,0,NONE,COMPLETED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-117 in Nyarugenge
+REC-0009,MTR-103,Nyarugenge,Muhima,2026-10-15,2026-10-16,140.34,13641,MINOR,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-103 in Nyarugenge
+REC-0010,MTR-126,Gasabo,Kacyiru,2026-10-11,2026-10-14,168.09,43615,MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-126 in Gasabo
+REC-0011,MTR-106,Nyarugenge,Nyamirambo,2026-11-20,2026-11-25,208.58,43230,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-106 in Nyarugenge
+REC-0012,MTR-142,Gasabo,Remera,2026-10-14,2026-10-15,171.07,"41,888 RWF",MODERATE,COMPLETED,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-142 in Gasabo
+REC-0013,MTR-130,Nyarugenge,Muhima,2026-11-01,2026-11-03,237.47,"59,026 RWF",,,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-130 in Nyarugenge
+REC-0014,MTR-147,Kicukiro,Gikondo,2026-11-07,2026-11-07,118.61,0,NONE,COMPLETED,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-147 in Kicukiro ; verify pressure
+REC-0015,MTR-119,Gasabo,Remera,2026-11-02,2026-11-04,235.41,52597,MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-119 in Gasabo
+REC-0016,MTR-108,Nyarugenge,Muhima,2026-11-13,2026-11-15,25.71,0,NONE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-108 in Nyarugenge
+REC-0017,MTR-123,Gasabo,Remera,2026-11-28,2026-11-28,30.86,4111,MINOR,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-123 in Gasabo
+REC-0018,MTR-118,Nyarugenge,Nyamirambo,2026-10-26,2026-10-23,401.22,143935,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-118 in Nyarugenge
+REC-0019,MTR-142,Nyarugenge,Nyamirambo,2026-10-23,2026-10-24,335.24,"109,823 RWF",CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-142 in Nyarugenge
+REC-0020,MTR-138,Gasabo,Kacyiru,2026-10-26,2026-10-28,106.13,11159,MINOR,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-138 in Gasabo
+REC-0021,MTR-130,Kicukiro,Niboye,2026-10-09,2026-10-13,416.63,173654,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-130 in Kicukiro ; verify pressure
+REC-0022,MTR-104,Kicukiro,Niboye,2026-10-06,2026-10-11,204.35,32060,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-104 in Kicukiro
+REC-0023,MTR-146,Kicukiro,Niboye,2026-10-12,2026-10-12,144.80,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-146 in Kicukiro
+REC-0024,MTR-131,Kicukiro,Niboye,2026-11-24,2026-11-28,302.03,124691,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-131 in Kicukiro
+REC-0025,MTR-123,Gasabo,Kimironko,2026-11-27,2026-11-27,36.42,3826,MINOR,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-123 in Gasabo
+REC-0026,MTR-146,Gasabo,Kimironko,2026-11-27,2026-11-28,170.03,38788,MODERATE,OPEN,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-146 in Gasabo
+REC-0027,MTR-148,Gasabo,Kimironko,2026-11-26,2026-11-28,298.17,121267,CRITICAL,ESCALATED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-148 in Gasabo
+REC-0028,MTR-104,Gasabo,Kimironko,2026-10-04,2026-10-07,278.31,57424,MODERATE,OPEN,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-104 in Gasabo ; verify pressure
+REC-0029,MTR-134,Gasabo,Remera,2026-11-22,2026-11-25,88.81,9026,MINOR,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-134 in Gasabo
+REC-0030,MTR-125,Kicukiro,Niboye,2026-10-25,2026-10-25,183.92,35037,MODERATE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-125 in Kicukiro
+REC-0031,MTR-127,Kicukiro,Niboye,2026-11-10,2026-11-12,411.57,118718,CRITICAL,ESCALATED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-127 in Kicukiro
+REC-0032,MTR-103,Gasabo,Kacyiru,2026-11-09,2026-11-11,362.42,128228,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-103 in Gasabo
+REC-0033,MTR-147,Nyarugenge,Muhima,2026-11-05,2026-11-07,380.27,106811,CRITICAL,ESCALATED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-147 in Nyarugenge
+REC-0034,MTR-116,Nyarugenge,Muhima,2026-11-03,2026-11-06,367.64,112026,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-116 in Nyarugenge
+REC-0035,MTR-137,Kicukiro,Niboye,2026-10-06,2026-10-11,364.41,135326,CRITICAL,ESCALATED,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-137 in Kicukiro ; verify pressure
+REC-0036,MTR-136,Gasabo,Remera,2026-11-08,2026-11-11,350.60,141554,CRITICAL,OPEN,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-136 in Gasabo
+REC-0037,MTR-123,Nyarugenge,Nyamirambo,2026-11-21,2026-11-25,280.74,111584,CRITICAL,ESCALATED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-123 in Nyarugenge
+REC-0038,MTR-143,Kicukiro,Gikondo,2026-11-07,2026-11-11,347.81,117327,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-143 in Kicukiro
+REC-0039,MTR-121,Nyarugenge,Nyamirambo,2026-11-17,2026-11-22,42.14,5051,MINOR,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-121 in Nyarugenge
+REC-0040,MTR-101,Nyarugenge,Muhima,2026-11-22,2026-11-23,165.11,29596,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-101 in Nyarugenge
+REC-0041,MTR-105,Nyarugenge,Nyamirambo,2026-10-05,2026-10-08,216.73,40676,MODERATE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-105 in Nyarugenge
+REC-0042,MTR-119,Gasabo,Kacyiru,2026-11-16,2026-11-16,31.76,0,NONE,COMPLETED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-119 in Gasabo ; verify pressure
+REC-0043,MTR-108,Nyarugenge,Muhima,2026-11-21,2026-11-23,169.67,39717,MODERATE,OPEN,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-108 in Nyarugenge
+REC-0044,MTR-148,Nyarugenge,Nyamirambo,2026-11-18,2026-11-18,381.49,115044,CRITICAL,OPEN,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-148 in Nyarugenge
+REC-0045,MTR-142,Gasabo,Remera,2026-10-02,2026-10-02,132.28,0,NONE,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-142 in Gasabo
+REC-0046,MTR-120,Gasabo,Remera,2026-11-28,2026-11-28,65.95,8496,MINOR,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-120 in Gasabo
+REC-0047,MTR-119,Nyarugenge,Muhima,2026-10-27,2026-10-28,299.22,87151,CRITICAL,ESCALATED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-119 in Nyarugenge
+REC-0048,MTR-120,Kicukiro,Gikondo,2026-11-08,2026-11-10,47.06,0,NONE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-120 in Kicukiro
+REC-0049,MTR-120,Gasabo,Kimironko,2026-11-23,2026-11-23,45.90,0,NONE,COMPLETED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-120 in Gasabo ; verify pressure
+REC-0050,MTR-133,Gasabo,Kimironko,2026-10-06,2026-10-09,38.31,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-133 in Gasabo
+REC-0051,MTR-138,Nyarugenge,Nyamirambo,2026-10-01,2026-10-01,357.66,125657,CRITICAL,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-138 in Nyarugenge
+REC-0052,MTR-117,Gasabo,Remera,2026-11-09,2026-11-10,223.11,45574,MODERATE,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-117 in Gasabo
+REC-0053,MTR-128,Kicukiro,Niboye,2026-11-12,2026-11-14,341.99,"97,495 RWF",CRITICAL,IN_PROGRESS,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-128 in Kicukiro
+REC-0054,MTR-112,Kicukiro,Gikondo,2026-10-11,2026-10-13,106.09,9572,MINOR,OPEN,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-112 in Kicukiro
+REC-0055,MTR-131,Gasabo,Remera,2026-11-13,2026-11-14,280.19,79793,CRITICAL,ESCALATED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-131 in Gasabo
+REC-0056,MTR-144,Gasabo,Kimironko,2026-10-13,2026-10-10,166.57,41975,MODERATE,OPEN,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-144 in Gasabo ; verify pressure
+REC-0057,MTR-128,Nyarugenge,Nyamirambo,,2026-10-12,218.52,41775,MODERATE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-128 in Nyarugenge
+REC-0058,MTR-136,Nyarugenge,Nyamirambo,2026-10-15,2026-10-16,301.51,125875,CRITICAL,OPEN,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-136 in Nyarugenge
+REC-0059,MTR-103,Nyarugenge,Nyamirambo,2026-11-09,2026-11-11,211.70,36331,MODERATE,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-103 in Nyarugenge
+REC-0060,MTR-138,Gasabo,Remera,2026-11-02,2026-11-02,150.14,0,NONE,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-138 in Gasabo
+REC-0061,MTR-105,Gasabo,Kimironko,2026-11-22,2026-11-22,381.54,113916,CRITICAL,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-105 in Gasabo
+REC-0062,MTR-122,Nyarugenge,Muhima,2026-11-26,2026-11-28,213.38,49544,MODERATE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-122 in Nyarugenge
+REC-0063,MTR-115,Kicukiro,Gikondo,2026-10-07,2026-10-09,369.45,106630,CRITICAL,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-115 in Kicukiro ; verify pressure
+REC-0064,MTR-131,Gasabo,Kacyiru,2026-11-12,2026-11-16,197.55,32040,MODERATE,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-131 in Gasabo
+REC-0065,MTR-106,Nyarugenge,Nyamirambo,2026-11-15,2026-11-18,21.88,0 RWF,NONE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-106 in Nyarugenge
+REC-0066,MTR-137,Kicukiro,Gikondo,2026-10-09,2026-10-11,327.23,131957,CRITICAL,ESCALATED,INSP-02,Field Technician,valve_check,Audit check for MTR-137 in Kicukiro
+REC-0067,MTR-114,Kicukiro,Gikondo,2026-11-04,2026-11-09,141.49,0,NONE,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-114 in Kicukiro
+REC-0068,MTR-112,Gasabo,Kimironko,2026-10-03,2026-10-06,148.78,0,NONE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-112 in Gasabo
+REC-0069,MTR-133,Gasabo,Kimironko,2026-11-22,2026-11-26,116.69,16054,MINOR,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-133 in Gasabo
+REC-0070,MTR-129,Gasabo,Kacyiru,2026-11-04,2026-11-06,357.69,128201,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,valve_check,Audit check for MTR-129 in Gasabo ; verify pressure
+REC-0071,MTR-125,Gasabo,Kimironko,2026-11-25,2026-11-27,205.66,46628,MODERATE,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-125 in Gasabo
+REC-0072,MTR-102,Kicukiro,Niboye,2026-11-27,2026-11-28,82.59,10810,MINOR,COMPLETED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-102 in Kicukiro
+REC-0073,MTR-119,Kicukiro,Gikondo,2026-11-28,2026-11-28,182.54,"35,672 RWF",MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-119 in Kicukiro
+REC-0074,MTR-135,Gasabo,Remera,2026-10-26,2026-10-26,328.53,94240,CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-135 in Gasabo
+REC-0075,MTR-132,Kicukiro,Niboye,2026-10-17,2026-10-22,148.80,18341,MINOR,OPEN,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-132 in Kicukiro
+REC-0076,MTR-132,Nyarugenge,Nyamirambo,2026-11-21,2026-11-22,359.51,"132,038 RWF",CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,valve_check,Audit check for MTR-132 in Nyarugenge
+REC-0077,MTR-102,Gasabo,Remera,2026-11-05,2026-11-08,159.07,0,NONE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-102 in Gasabo ; verify pressure
+REC-0078,MTR-145,Gasabo,Kimironko,2026-11-17,2026-11-17,323.97,114418,CRITICAL,OPEN,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-145 in Gasabo
+REC-0079,MTR-142,Gasabo,Kimironko,2026-11-27,2026-11-28,119.44,0,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-142 in Gasabo
+REC-0080,MTR-121,Gasabo,Remera,2026-11-26,2026-11-28,117.21,15254,MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-121 in Gasabo
+REC-0081,MTR-117,Nyarugenge,Nyamirambo,2026-10-02,2026-10-06,365.28,133452,CRITICAL,OPEN,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-117 in Nyarugenge
+REC-0082,MTR-101,Kicukiro,Niboye,2026-10-22,2026-10-27,106.17,13678,MINOR,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-101 in Kicukiro
+REC-0083,MTR-115,Gasabo,Remera,2026-11-01,2026-11-03,192.80,47930,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-115 in Gasabo
+REC-0084,MTR-126,Gasabo,Remera,2026-11-02,2026-11-07,73.95,0,NONE,COMPLETED,INSP-04,Meter Specialist,valve_check,Audit check for MTR-126 in Gasabo ; verify pressure
+REC-0085,MTR-103,Nyarugenge,Nyamirambo,2026-10-03,2026-10-07,84.24,0 RWF,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-103 in Nyarugenge
+REC-0086,MTR-136,Nyarugenge,Muhima,2026-11-17,2026-11-17,172.64,"38,304 RWF",MODERATE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-136 in Nyarugenge
+REC-0087,MTR-127,Nyarugenge,Nyamirambo,2026-10-13,2026-10-17,155.50,20472,MINOR,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-127 in Nyarugenge
+REC-0088,MTR-127,Gasabo,Kimironko,2026-10-22,2026-10-25,225.25,44058,MODERATE,IN_PROGRESS,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-127 in Gasabo
+REC-0089,MTR-109,Gasabo,Kimironko,2026-10-25,2026-10-28,154.81,12893,MINOR,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-109 in Gasabo
+REC-0090,MTR-112,Nyarugenge,Nyamirambo,2026-10-20,2026-10-23,342.34,128575,CRITICAL,OPEN,INSP-04,Meter Specialist,valve_check,Audit check for MTR-112 in Nyarugenge
+REC-0091,MTR-150,Gasabo,Remera,2026-11-04,2026-11-08,246.38,52094,MODERATE,IN_PROGRESS,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-150 in Gasabo ; verify pressure
+REC-0092,MTR-111,Kicukiro,Niboye,2026-11-15,2026-11-17,48.26,0,NONE,COMPLETED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-111 in Kicukiro
+REC-0093,MTR-116,Kicukiro,Niboye,2026-10-22,2026-10-24,219.16,"47,225 RWF",MODERATE,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-116 in Kicukiro
+REC-0094,MTR-139,Gasabo,Kimironko,2026-11-17,2026-11-17,72.59,6578,MINOR,OPEN,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-139 in Gasabo
+REC-0095,MTR-108,Kicukiro,Gikondo,2026-10-10,2026-10-10,106.91,0,NONE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-108 in Kicukiro
+REC-0096,MTR-133,Gasabo,Kacyiru,2026-10-09,2026-10-14,173.93,32105,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-133 in Gasabo
+REC-0097,MTR-114,Kicukiro,Gikondo,,2026-10-14,44.46,0 RWF,NONE,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-114 in Kicukiro
+REC-0098,MTR-121,Gasabo,Remera,2026-11-16,2026-11-17,22.04,2919,MINOR,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-121 in Gasabo ; verify pressure
+REC-0099,MTR-138,Nyarugenge,Nyamirambo,2026-10-16,2026-10-17,199.68,47791,MODERATE,COMPLETED,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-138 in Nyarugenge
+REC-0100,MTR-128,Gasabo,Kimironko,2026-11-11,2026-11-08,104.16,8793,MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-128 in Gasabo
+REC-0101,MTR-130,Nyarugenge,Nyamirambo,2026-11-10,2026-11-14,341.19,105201,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,valve_check,Audit check for MTR-130 in Nyarugenge
+REC-0102,MTR-112,Kicukiro,Gikondo,2026-11-11,2026-11-13,21.30,2925,MINOR,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-112 in Kicukiro
+REC-0103,MTR-114,Gasabo,Kacyiru,2026-10-19,2026-10-19,312.41,127127,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-114 in Gasabo
+REC-0104,MTR-121,Nyarugenge,Nyamirambo,2026-11-10,2026-11-15,356.78,113926,CRITICAL,ESCALATED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-121 in Nyarugenge
+REC-0105,MTR-120,Gasabo,Kacyiru,2026-11-17,2026-11-18,133.05,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-120 in Gasabo ; verify pressure
+REC-0106,MTR-134,Gasabo,Kacyiru,2026-10-06,2026-10-08,281.64,110189,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-134 in Gasabo
+REC-0107,MTR-129,Gasabo,Remera,2026-10-01,2026-10-05,134.55,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-129 in Gasabo
+REC-0108,MTR-122,Nyarugenge,Nyamirambo,2026-11-04,2026-11-08,51.27,6461,MINOR,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-122 in Nyarugenge
+REC-0109,MTR-147,Kicukiro,Gikondo,2026-11-19,2026-11-19,39.25,0,NONE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-147 in Kicukiro
+REC-0110,MTR-136,Gasabo,Kacyiru,2026-11-17,2026-11-18,30.67,"3,822 RWF",MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-136 in Gasabo
+REC-0111,MTR-131,Kicukiro,Gikondo,2026-11-06,2026-11-10,19.90,2173,MINOR,OPEN,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-131 in Kicukiro
+REC-0112,MTR-102,Kicukiro,Gikondo,2026-10-11,2026-10-11,216.65,49215,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-102 in Kicukiro ; verify pressure
+REC-0113,MTR-124,Nyarugenge,Nyamirambo,2026-11-03,2026-11-07,183.48,37315,MODERATE,OPEN,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-124 in Nyarugenge
+REC-0114,MTR-116,Kicukiro,Gikondo,2026-11-21,2026-11-18,349.44,102267,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-116 in Kicukiro
+REC-0115,MTR-147,Kicukiro,Niboye,2026-10-03,2026-10-07,92.90,0,NONE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-147 in Kicukiro
+REC-0116,MTR-150,Nyarugenge,Nyamirambo,2026-10-27,2026-10-28,105.90,0 RWF,NONE,COMPLETED,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-150 in Nyarugenge
+REC-0117,MTR-138,Kicukiro,Gikondo,2026-11-26,2026-11-28,65.45,6744,MINOR,OPEN,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-138 in Kicukiro
+REC-0118,MTR-147,Nyarugenge,Muhima,2026-10-12,2026-10-13,350.48,137008,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-147 in Nyarugenge
+REC-0119,MTR-150,Gasabo,Remera,2026-10-13,2026-10-17,47.40,0,NONE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-150 in Gasabo ; verify pressure
+REC-0120,MTR-149,Kicukiro,Gikondo,2026-11-22,2026-11-27,397.87,150898,CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,valve_check,Audit check for MTR-149 in Kicukiro
+REC-0121,MTR-146,Kicukiro,Niboye,2026-11-27,2026-11-28,153.95,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-146 in Kicukiro
+REC-0122,MTR-115,Gasabo,Remera,2026-10-03,2026-10-07,362.64,113354,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-115 in Gasabo
+REC-0123,MTR-141,Kicukiro,Niboye,2026-10-19,2026-10-21,32.73,4477,MINOR,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-141 in Kicukiro
+REC-0124,MTR-102,Kicukiro,Gikondo,,2026-11-27,276.22,68935,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-102 in Kicukiro
+REC-0125,MTR-123,Kicukiro,Gikondo,2026-11-16,2026-11-17,229.05,35847,MODERATE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-123 in Kicukiro
+REC-0126,MTR-135,Nyarugenge,Nyamirambo,2026-11-12,2026-11-15,189.42,38188,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-135 in Nyarugenge ; verify pressure
+REC-0127,MTR-141,Gasabo,Remera,2026-10-14,2026-10-15,356.24,140337,CRITICAL,ESCALATED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-141 in Gasabo
+REC-0128,MTR-133,Gasabo,Kimironko,,2026-10-27,210.80,"48,272 RWF",MODERATE,COMPLETED,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-133 in Gasabo
+REC-0129,MTR-143,Gasabo,Kimironko,2026-10-22,2026-10-27,173.40,"38,882 RWF",MODERATE,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-143 in Gasabo
+REC-0130,MTR-102,Gasabo,Kimironko,2026-11-24,2026-11-25,294.38,110571,CRITICAL,ESCALATED,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-102 in Gasabo
+REC-0131,MTR-108,Nyarugenge,Muhima,2026-10-12,2026-10-14,179.57,35399,MODERATE,COMPLETED,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-108 in Nyarugenge
+REC-0132,MTR-111,Nyarugenge,Muhima,2026-11-02,2026-11-05,187.53,"35,405 RWF",MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,valve_check,Audit check for MTR-111 in Nyarugenge
+REC-0133,MTR-131,Gasabo,Kacyiru,2026-11-16,2026-11-17,15.21,"1,406 RWF",MINOR,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-131 in Gasabo ; verify pressure
+REC-0134,MTR-120,Nyarugenge,Muhima,2026-10-13,2026-10-14,164.64,37181,MODERATE,IN_PROGRESS,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-120 in Nyarugenge
+REC-0135,MTR-111,Gasabo,Kimironko,2026-10-19,2026-10-21,236.21,58944,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-111 in Gasabo
+REC-0136,MTR-145,Gasabo,Kacyiru,2026-10-25,2026-10-27,190.24,29091,MODERATE,COMPLETED,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-145 in Gasabo
+REC-0137,MTR-125,Nyarugenge,Nyamirambo,2026-11-01,2026-11-04,95.65,12085,MINOR,COMPLETED,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-125 in Nyarugenge
+REC-0138,MTR-142,Gasabo,Kimironko,,2026-11-15,139.01,15378,MINOR,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-142 in Gasabo
+REC-0139,MTR-125,Gasabo,Kacyiru,2026-11-24,2026-11-27,357.09,"142,199 RWF",CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-125 in Gasabo
+REC-0140,MTR-122,Nyarugenge,Muhima,2026-11-19,2026-11-20,147.72,13553,MINOR,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-122 in Nyarugenge ; verify pressure
+REC-0141,MTR-149,Nyarugenge,Nyamirambo,2026-11-20,2026-11-23,258.39,52528,MODERATE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-149 in Nyarugenge
+REC-0142,MTR-114,Kicukiro,Niboye,2026-10-18,2026-10-19,419.39,157774,,,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-114 in Kicukiro
+REC-0143,MTR-117,Kicukiro,Niboye,2026-10-22,2026-10-24,92.71,7586,MINOR,COMPLETED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-117 in Kicukiro
+REC-0144,MTR-124,Nyarugenge,Nyamirambo,2026-10-14,2026-10-16,259.12,57119,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-124 in Nyarugenge
+REC-0145,MTR-124,Nyarugenge,Nyamirambo,2026-11-19,2026-11-22,171.02,38952,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-124 in Nyarugenge
+REC-0146,MTR-114,Nyarugenge,Muhima,2026-11-02,2026-11-06,245.92,56494,MODERATE,IN_PROGRESS,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-114 in Nyarugenge
+REC-0147,MTR-104,Gasabo,Kimironko,2026-11-09,2026-11-11,94.76,12772,MINOR,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-104 in Gasabo ; verify pressure
+REC-0148,MTR-111,Gasabo,Kimironko,2026-10-27,2026-10-27,205.47,50457,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-111 in Gasabo
+REC-0149,MTR-138,Kicukiro,Niboye,2026-11-04,2026-11-07,137.99,0,NONE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-138 in Kicukiro
+REC-0150,MTR-142,Gasabo,Remera,2026-10-15,2026-10-20,254.22,60146,MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-142 in Gasabo
+REC-0151,MTR-111,Nyarugenge,Nyamirambo,2026-10-28,2026-10-28,394.14,127031,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-111 in Nyarugenge
+REC-0152,MTR-127,Kicukiro,Gikondo,2026-11-10,2026-11-13,113.27,0,NONE,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-127 in Kicukiro
+REC-0153,MTR-130,Gasabo,Kacyiru,2026-11-07,2026-11-11,161.65,28634,MODERATE,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-130 in Gasabo
+REC-0154,MTR-145,Nyarugenge,Nyamirambo,2026-10-17,2026-10-20,52.21,0,NONE,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-145 in Nyarugenge ; verify pressure
+REC-0155,MTR-133,Gasabo,Kimironko,2026-11-04,2026-11-09,415.57,170625,CRITICAL,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-133 in Gasabo
+REC-0156,MTR-145,Nyarugenge,Nyamirambo,2026-10-22,2026-10-22,106.59,0,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-145 in Nyarugenge
+REC-0157,MTR-107,Nyarugenge,Muhima,2026-10-07,2026-10-11,126.54,0,NONE,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-107 in Nyarugenge
+REC-0158,MTR-127,Nyarugenge,Muhima,2026-10-25,2026-10-25,279.58,51813,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-127 in Nyarugenge
+REC-0159,MTR-143,Kicukiro,Niboye,2026-10-03,2026-10-04,239.30,42594,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-143 in Kicukiro
+REC-0160,MTR-136,Kicukiro,Gikondo,2026-11-23,2026-11-28,13.26,1106,MINOR,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-136 in Kicukiro
+REC-0161,MTR-138,Gasabo,Kimironko,2026-11-12,2026-11-12,263.52,47130,MODERATE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-138 in Gasabo ; verify pressure
+REC-0162,MTR-129,Gasabo,Kimironko,2026-11-25,2026-11-25,221.78,40024,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-129 in Gasabo
+REC-0163,MTR-107,Nyarugenge,Nyamirambo,2026-10-22,2026-10-22,382.65,159822,CRITICAL,OPEN,INSP-04,Meter Specialist,valve_check,Audit check for MTR-107 in Nyarugenge
+REC-0164,MTR-148,Gasabo,Kacyiru,2026-10-06,2026-10-10,147.86,16890,MINOR,COMPLETED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-148 in Gasabo
+REC-0165,MTR-114,Nyarugenge,Nyamirambo,2026-10-06,2026-10-11,320.82,96398,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-114 in Nyarugenge
+REC-0166,MTR-114,Kicukiro,Gikondo,2026-10-24,2026-10-27,272.48,53906,MODERATE,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-114 in Kicukiro
+REC-0167,MTR-144,Gasabo,Remera,2026-10-02,2026-10-07,340.36,138722,CRITICAL,ESCALATED,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-144 in Gasabo
+REC-0168,MTR-128,Kicukiro,Niboye,2026-10-07,2026-10-11,67.36,0,NONE,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-128 in Kicukiro ; verify pressure
+REC-0169,MTR-127,Kicukiro,Niboye,2026-10-14,2026-10-14,53.51,5537,MINOR,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-127 in Kicukiro
+REC-0170,MTR-118,Nyarugenge,Nyamirambo,2026-10-18,2026-10-21,217.88,39664,MODERATE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-118 in Nyarugenge
+REC-0171,MTR-143,Kicukiro,Niboye,2026-10-20,2026-10-20,231.17,58728,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-143 in Kicukiro
+REC-0172,MTR-148,Gasabo,Kacyiru,2026-10-28,2026-10-28,215.94,38603,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-148 in Gasabo
+REC-0173,MTR-127,Kicukiro,Niboye,2026-11-25,2026-11-28,268.74,40385,MODERATE,OPEN,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-127 in Kicukiro
+REC-0174,MTR-116,Gasabo,Remera,2026-11-28,2026-11-28,87.05,11447,,,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-116 in Gasabo
+REC-0175,MTR-143,Gasabo,Kacyiru,2026-10-19,2026-10-23,339.10,"121,115 RWF",CRITICAL,OPEN,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-143 in Gasabo ; verify pressure
+REC-0176,MTR-101,Gasabo,Remera,2026-10-02,2026-10-02,185.96,47824,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-101 in Gasabo
+REC-0177,MTR-116,Nyarugenge,Nyamirambo,2026-10-25,2026-10-27,93.05,10779,MINOR,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-116 in Nyarugenge
+REC-0178,MTR-106,Gasabo,Remera,2026-11-24,2026-11-27,106.21,12261,MINOR,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-106 in Gasabo
+REC-0179,MTR-101,Nyarugenge,Muhima,2026-10-07,2026-10-10,351.81,111449,CRITICAL,OPEN,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-101 in Nyarugenge
+REC-0180,MTR-108,Nyarugenge,Muhima,2026-10-20,2026-10-24,267.93,62471,MODERATE,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-108 in Nyarugenge
+REC-0181,MTR-118,Nyarugenge,Muhima,2026-10-07,2026-10-08,115.46,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-118 in Nyarugenge
+REC-0182,MTR-127,Gasabo,Remera,,2026-10-28,112.92,15386,MINOR,OPEN,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-127 in Gasabo ; verify pressure
+REC-0183,MTR-124,Kicukiro,Gikondo,2026-10-01,2026-10-01,343.62,"114,405 RWF",CRITICAL,ESCALATED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-124 in Kicukiro
+REC-0184,MTR-144,Gasabo,Remera,2026-11-06,2026-11-10,372.80,"111,637 RWF",CRITICAL,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-144 in Gasabo
+REC-0185,MTR-135,Nyarugenge,Muhima,2026-10-02,2026-10-07,390.87,120474,CRITICAL,OPEN,INSP-02,Field Technician,valve_check,Audit check for MTR-135 in Nyarugenge
+REC-0186,MTR-104,Kicukiro,Niboye,2026-10-26,2026-10-26,215.67,46961,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-104 in Kicukiro
+REC-0187,MTR-104,Nyarugenge,Muhima,2026-11-19,2026-11-24,334.93,102093,CRITICAL,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-104 in Nyarugenge
+REC-0188,MTR-109,Gasabo,Remera,2026-10-18,2026-10-22,204.61,44643,MODERATE,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-109 in Gasabo
+REC-0189,MTR-106,Gasabo,Kacyiru,2026-11-13,2026-11-14,174.89,34395,MODERATE,OPEN,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-106 in Gasabo ; verify pressure
+REC-0190,MTR-104,Gasabo,Remera,2026-10-14,2026-10-17,46.45,4124,MINOR,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-104 in Gasabo
+REC-0191,MTR-134,Gasabo,Remera,2026-10-22,2026-10-25,151.22,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-134 in Gasabo
+REC-0192,MTR-148,Nyarugenge,Muhima,2026-10-08,2026-10-11,246.21,39651,MODERATE,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-148 in Nyarugenge
+REC-0193,MTR-110,Gasabo,Remera,2026-11-21,2026-11-22,124.76,11234,MINOR,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-110 in Gasabo
+REC-0194,MTR-140,Gasabo,Kimironko,2026-10-20,2026-10-22,395.65,121277,CRITICAL,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-140 in Gasabo
+REC-0195,MTR-120,Gasabo,Kimironko,2026-10-24,2026-10-24,49.71,0,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-120 in Gasabo
+REC-0196,MTR-138,Kicukiro,Niboye,2026-10-07,2026-10-04,17.37,1691,MINOR,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-138 in Kicukiro ; verify pressure
+REC-0197,MTR-128,Gasabo,Remera,2026-10-27,2026-10-28,61.74,0 RWF,NONE,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-128 in Gasabo
+REC-0198,MTR-104,Kicukiro,Gikondo,2026-10-24,2026-10-24,404.86,134540,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-104 in Kicukiro
+REC-0199,MTR-118,Gasabo,Kacyiru,2026-10-13,2026-10-13,388.86,137191,CRITICAL,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-118 in Gasabo
+REC-0200,MTR-115,Nyarugenge,Muhima,2026-10-13,2026-10-14,379.47,146305,CRITICAL,ESCALATED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-115 in Nyarugenge
+REC-0201,MTR-120,Kicukiro,Gikondo,2026-11-06,2026-11-08,157.67,15654,,,INSP-01,Leak Auditor,valve_check,Audit check for MTR-120 in Kicukiro
+REC-0202,MTR-114,Nyarugenge,Nyamirambo,2026-11-24,2026-11-24,154.75,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-114 in Nyarugenge
+REC-0203,MTR-144,Nyarugenge,Nyamirambo,2026-11-04,2026-11-08,198.72,34896,MODERATE,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-144 in Nyarugenge ; verify pressure
+REC-0204,MTR-106,Gasabo,Kacyiru,2026-11-06,2026-11-07,348.56,139316,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-106 in Gasabo
+REC-0205,MTR-116,Gasabo,Kimironko,2026-11-05,2026-11-08,300.58,"116,324 RWF",CRITICAL,ESCALATED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-116 in Gasabo
+REC-0206,MTR-106,Gasabo,Kimironko,2026-10-22,2026-10-26,80.46,0,NONE,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-106 in Gasabo
+REC-0207,MTR-126,Nyarugenge,Nyamirambo,2026-10-24,2026-10-27,260.60,52390,MODERATE,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-126 in Nyarugenge
+REC-0208,MTR-112,Gasabo,Kimironko,2026-11-09,2026-11-10,389.97,159907,CRITICAL,ESCALATED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-112 in Gasabo
+REC-0209,MTR-141,Nyarugenge,Muhima,2026-11-17,2026-11-19,367.55,125246,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-141 in Nyarugenge
+REC-0210,MTR-143,Gasabo,Remera,2026-10-06,2026-10-10,289.17,"98,405 RWF",CRITICAL,ESCALATED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-143 in Gasabo ; verify pressure
+REC-0211,MTR-133,Kicukiro,Niboye,2026-11-01,2026-11-03,38.80,0,NONE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-133 in Kicukiro
+REC-0212,MTR-103,Kicukiro,Niboye,2026-10-19,2026-10-22,157.27,0,NONE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-103 in Kicukiro
+REC-0213,MTR-131,Gasabo,Kimironko,2026-10-17,2026-10-18,391.43,118850,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-131 in Gasabo
+REC-0214,MTR-108,Nyarugenge,Nyamirambo,2026-11-14,2026-11-17,387.85,129016,CRITICAL,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-108 in Nyarugenge
+REC-0215,MTR-110,Kicukiro,Gikondo,2026-10-26,2026-10-28,374.29,106924,CRITICAL,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-110 in Kicukiro
+REC-0216,MTR-126,Nyarugenge,Muhima,2026-10-06,2026-10-06,180.14,27980,MODERATE,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-126 in Nyarugenge
+REC-0217,MTR-134,Nyarugenge,Nyamirambo,2026-10-03,2026-10-06,334.43,98526,,,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-134 in Nyarugenge ; verify pressure
+REC-0218,MTR-105,Kicukiro,Niboye,2026-11-06,2026-11-10,63.38,0 RWF,NONE,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-105 in Kicukiro
+REC-0219,MTR-127,Gasabo,Kacyiru,2026-10-14,2026-10-17,247.17,39896,MODERATE,OPEN,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-127 in Gasabo
+REC-0220,MTR-114,Kicukiro,Gikondo,2026-11-19,2026-11-20,267.89,47401,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-114 in Kicukiro
+REC-0221,MTR-138,Gasabo,Remera,2026-11-26,2026-11-28,341.85,131225,,,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-138 in Gasabo
+REC-0222,MTR-142,Gasabo,Remera,2026-11-16,2026-11-19,35.07,0,NONE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-142 in Gasabo
+REC-0223,MTR-111,Kicukiro,Niboye,,2026-11-08,231.55,51721,MODERATE,COMPLETED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-111 in Kicukiro
+REC-0224,MTR-104,Gasabo,Kacyiru,2026-11-23,2026-11-24,224.06,45867,MODERATE,IN_PROGRESS,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-104 in Gasabo ; verify pressure
+REC-0225,MTR-120,Nyarugenge,Nyamirambo,2026-10-12,2026-10-17,48.52,6125,MINOR,COMPLETED,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-120 in Nyarugenge
+REC-0226,MTR-104,Gasabo,Kacyiru,2026-10-27,2026-10-28,259.24,"54,946 RWF",MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-104 in Gasabo
+REC-0227,MTR-106,Gasabo,Kimironko,2026-11-13,2026-11-17,120.93,14291,,,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-106 in Gasabo
+REC-0228,MTR-116,Nyarugenge,Nyamirambo,2026-10-17,2026-10-19,229.96,54506,MODERATE,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-116 in Nyarugenge
+REC-0229,MTR-141,Nyarugenge,Muhima,2026-10-20,2026-10-20,373.81,155613,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-141 in Nyarugenge
+REC-0230,MTR-102,Gasabo,Remera,2026-11-28,2026-11-28,367.22,141983,CRITICAL,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-102 in Gasabo
+REC-0231,MTR-115,Nyarugenge,Muhima,2026-10-03,2026-10-03,240.72,56049,MODERATE,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-115 in Nyarugenge ; verify pressure
+REC-0232,MTR-140,Nyarugenge,Nyamirambo,2026-10-28,2026-10-28,117.65,9680,,,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-140 in Nyarugenge
+REC-0233,MTR-109,Nyarugenge,Nyamirambo,2026-11-16,2026-11-19,118.01,15770,MINOR,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-109 in Nyarugenge
+REC-0234,MTR-138,Gasabo,Remera,2026-10-21,2026-10-24,255.15,52002,MODERATE,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-138 in Gasabo
+REC-0235,MTR-134,Nyarugenge,Nyamirambo,2026-10-22,2026-10-25,318.51,90704,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-134 in Nyarugenge
+REC-0236,MTR-102,Kicukiro,Gikondo,2026-11-16,2026-11-16,33.09,4520,MINOR,OPEN,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-102 in Kicukiro
+REC-0237,MTR-103,Kicukiro,Niboye,2026-11-23,2026-11-27,294.98,120972,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-103 in Kicukiro
+REC-0238,MTR-149,Kicukiro,Gikondo,2026-10-24,2026-10-25,327.01,124910,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-149 in Kicukiro ; verify pressure
+REC-0239,MTR-148,Nyarugenge,Nyamirambo,2026-10-09,2026-10-12,309.68,97173,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-148 in Nyarugenge
+REC-0240,MTR-143,Gasabo,Remera,2026-11-24,2026-11-26,87.02,11081,MINOR,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-143 in Gasabo
+REC-0241,MTR-131,Gasabo,Remera,,2026-10-28,310.82,123312,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-131 in Gasabo
+REC-0242,MTR-127,Kicukiro,Niboye,2026-11-27,2026-11-28,417.72,154942,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-127 in Kicukiro
+REC-0243,MTR-125,Gasabo,Kacyiru,2026-11-02,2026-11-04,126.54,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-125 in Gasabo
+REC-0244,MTR-106,Gasabo,Remera,2026-10-04,2026-10-04,297.28,110842,CRITICAL,ESCALATED,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-106 in Gasabo
+REC-0245,MTR-122,Kicukiro,Niboye,2026-11-03,2026-11-07,221.66,44552,MODERATE,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-122 in Kicukiro ; verify pressure
+REC-0246,MTR-105,Gasabo,Remera,2026-11-20,2026-11-23,336.08,96926,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-105 in Gasabo
+REC-0247,MTR-102,Nyarugenge,Muhima,2026-11-06,2026-11-06,252.54,48485,MODERATE,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-102 in Nyarugenge
+REC-0248,MTR-132,Kicukiro,Gikondo,2026-11-10,2026-11-14,130.98,18144,MINOR,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-132 in Kicukiro
+REC-0249,MTR-101,Gasabo,Kacyiru,2026-10-26,2026-10-28,164.46,39027,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-101 in Gasabo
+REC-0250,MTR-132,Kicukiro,Niboye,2026-11-13,2026-11-17,303.45,91769,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,valve_check,Audit check for MTR-132 in Kicukiro
+REC-0251,MTR-101,Gasabo,Kacyiru,2026-11-23,2026-11-26,324.97,95226,CRITICAL,ESCALATED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-101 in Gasabo
+REC-0252,MTR-119,Nyarugenge,Muhima,2026-10-16,2026-10-21,14.13,0,NONE,COMPLETED,INSP-04,Meter Specialist,valve_check,Audit check for MTR-119 in Nyarugenge ; verify pressure
+REC-0253,MTR-101,Gasabo,Kimironko,2026-10-02,2026-10-03,45.40,5658,MINOR,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-101 in Gasabo
+REC-0254,MTR-111,Kicukiro,Gikondo,2026-11-26,2026-11-28,318.06,100937,CRITICAL,ESCALATED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-111 in Kicukiro
+REC-0255,MTR-120,Kicukiro,Gikondo,2026-11-16,2026-11-18,239.53,55280,MODERATE,OPEN,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-120 in Kicukiro
+REC-0256,MTR-109,Gasabo,Remera,,2026-11-28,328.19,109056,CRITICAL,OPEN,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-109 in Gasabo
+REC-0257,MTR-115,Gasabo,Kimironko,2026-11-11,2026-11-16,380.19,108045,CRITICAL,OPEN,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-115 in Gasabo
+REC-0258,MTR-112,Kicukiro,Niboye,2026-10-14,2026-10-14,59.84,6824,MINOR,COMPLETED,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-112 in Kicukiro
+REC-0259,MTR-114,Gasabo,Remera,2026-11-22,2026-11-22,322.46,"132,233 RWF",CRITICAL,ESCALATED,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-114 in Gasabo ; verify pressure
+REC-0260,MTR-145,Gasabo,Remera,2026-11-12,2026-11-15,388.11,149921,CRITICAL,ESCALATED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-145 in Gasabo
+REC-0261,MTR-127,Nyarugenge,Muhima,2026-11-26,2026-11-28,375.38,149104,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,valve_check,Audit check for MTR-127 in Nyarugenge
+REC-0262,MTR-137,Gasabo,Remera,2026-11-06,2026-11-06,305.40,110019,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-137 in Gasabo
+REC-0263,MTR-120,Nyarugenge,Muhima,,2026-11-23,171.41,28788,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-120 in Nyarugenge
+REC-0264,MTR-119,Kicukiro,Gikondo,2026-10-23,2026-10-25,86.58,0,NONE,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-119 in Kicukiro
+REC-0265,MTR-132,Gasabo,Kimironko,2026-10-09,2026-10-14,31.58,4139,MINOR,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-132 in Gasabo
+REC-0266,MTR-113,Gasabo,Kacyiru,2026-11-08,2026-11-09,352.50,120037,CRITICAL,ESCALATED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-113 in Gasabo ; verify pressure
+REC-0267,MTR-134,Gasabo,Remera,2026-11-21,2026-11-22,155.02,0,NONE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-134 in Gasabo
+REC-0268,MTR-122,Gasabo,Remera,2026-11-12,2026-11-15,141.26,"11,595 RWF",MINOR,COMPLETED,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-122 in Gasabo
+REC-0269,MTR-107,Gasabo,Remera,2026-11-15,2026-11-16,110.23,9635,MINOR,COMPLETED,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-107 in Gasabo
+REC-0270,MTR-103,Gasabo,Remera,2026-10-27,2026-10-28,54.28,6443,MINOR,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-103 in Gasabo
+REC-0271,MTR-135,Gasabo,Kimironko,2026-10-20,2026-10-24,41.63,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-135 in Gasabo
+REC-0272,MTR-118,Kicukiro,Niboye,2026-11-07,2026-11-10,308.43,106267,CRITICAL,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-118 in Kicukiro
+REC-0273,MTR-110,Gasabo,Remera,2026-11-17,2026-11-20,142.30,16883,MINOR,OPEN,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-110 in Gasabo ; verify pressure
+REC-0274,MTR-101,Nyarugenge,Nyamirambo,2026-10-15,2026-10-19,222.10,55760,MODERATE,OPEN,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-101 in Nyarugenge
+REC-0275,MTR-116,Gasabo,Kimironko,2026-10-05,2026-10-09,328.65,"94,210 RWF",CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-116 in Gasabo
+REC-0276,MTR-150,Nyarugenge,Nyamirambo,2026-11-10,2026-11-15,174.90,"41,739 RWF",MODERATE,COMPLETED,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-150 in Nyarugenge
+REC-0277,MTR-116,Gasabo,Remera,2026-11-04,2026-11-06,227.68,51131,MODERATE,OPEN,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-116 in Gasabo
+REC-0278,MTR-121,Gasabo,Kacyiru,2026-11-12,2026-11-15,274.93,62004,MODERATE,COMPLETED,INSP-04,Meter Specialist,valve_check,Audit check for MTR-121 in Gasabo
+REC-0279,MTR-136,Gasabo,Kimironko,2026-11-12,2026-11-14,406.00,117182,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-136 in Gasabo
+REC-0280,MTR-129,Gasabo,Kimironko,2026-11-06,2026-11-08,264.66,58611,MODERATE,OPEN,INSP-04,Meter Specialist,valve_check,Audit check for MTR-129 in Gasabo ; verify pressure
+REC-0281,MTR-108,Nyarugenge,Muhima,2026-11-19,2026-11-19,188.96,37245,MODERATE,IN_PROGRESS,INSP-02,Field Technician,valve_check,Audit check for MTR-108 in Nyarugenge
+REC-0282,MTR-134,Kicukiro,Niboye,2026-10-07,2026-10-11,35.33,3381,MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-134 in Kicukiro
+REC-0283,MTR-114,Nyarugenge,Nyamirambo,2026-10-09,2026-10-12,85.09,10267,MINOR,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-114 in Nyarugenge
+REC-0284,MTR-115,Kicukiro,Niboye,2026-10-28,2026-10-28,76.95,0,NONE,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-115 in Kicukiro
+REC-0285,MTR-127,Kicukiro,Gikondo,2026-10-07,2026-10-10,17.83,1579,MINOR,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-127 in Kicukiro
+REC-0286,MTR-147,Gasabo,Kacyiru,2026-10-02,2026-10-07,239.77,41480,MODERATE,IN_PROGRESS,INSP-05,Field Technician,valve_check,Audit check for MTR-147 in Gasabo
+REC-0287,MTR-111,Gasabo,Remera,2026-11-02,2026-11-04,242.48,37516,MODERATE,OPEN,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-111 in Gasabo ; verify pressure
+REC-0288,MTR-114,Gasabo,Kacyiru,2026-11-24,2026-11-27,270.55,"65,231 RWF",MODERATE,COMPLETED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-114 in Gasabo
+REC-0289,MTR-115,Gasabo,Kimironko,2026-11-14,2026-11-15,377.75,118638,CRITICAL,OPEN,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-115 in Gasabo
+REC-0290,MTR-116,Gasabo,Kacyiru,2026-10-20,2026-10-23,16.68,0,NONE,COMPLETED,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-116 in Gasabo
+REC-0291,MTR-143,Nyarugenge,Nyamirambo,2026-10-11,2026-10-13,119.74,15910,MINOR,OPEN,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-143 in Nyarugenge
+REC-0292,MTR-135,Kicukiro,Gikondo,2026-10-23,2026-10-25,126.76,13828,MINOR,COMPLETED,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-135 in Kicukiro
+REC-0293,MTR-111,Gasabo,Remera,2026-10-23,2026-10-24,250.00,59163,MODERATE,IN_PROGRESS,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-111 in Gasabo
+REC-0294,MTR-137,Gasabo,Kacyiru,2026-10-11,2026-10-16,207.84,53185,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-137 in Gasabo ; verify pressure
+REC-0295,MTR-149,Nyarugenge,Muhima,2026-10-10,2026-10-12,80.23,0,NONE,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-149 in Nyarugenge
+REC-0296,MTR-122,Gasabo,Kimironko,2026-10-22,2026-10-26,158.37,0 RWF,NONE,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-122 in Gasabo
+REC-0297,MTR-137,Gasabo,Remera,,2026-10-08,307.31,118130,CRITICAL,OPEN,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-137 in Gasabo
+REC-0298,MTR-140,Nyarugenge,Nyamirambo,2026-10-04,2026-10-04,241.26,60801,MODERATE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-140 in Nyarugenge
+REC-0299,MTR-126,Gasabo,Remera,2026-11-22,2026-11-22,63.34,5408,MINOR,OPEN,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-126 in Gasabo
+REC-0300,MTR-117,Kicukiro,Niboye,2026-10-04,2026-10-09,410.11,118456,,,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-117 in Kicukiro
+REC-0301,MTR-117,Gasabo,Kacyiru,2026-10-10,2026-10-10,100.17,0,NONE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-117 in Gasabo ; verify pressure
+REC-0302,MTR-105,Gasabo,Kimironko,2026-11-11,2026-11-16,393.28,152646,CRITICAL,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-105 in Gasabo
+REC-0303,MTR-144,Gasabo,Kimironko,2026-11-13,2026-11-14,286.29,106633,,,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-144 in Gasabo
+REC-0304,MTR-111,Nyarugenge,Muhima,2026-10-27,2026-10-28,63.51,0,NONE,COMPLETED,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-111 in Nyarugenge
+REC-0305,MTR-111,Gasabo,Remera,2026-10-16,2026-10-21,52.72,5303,MINOR,COMPLETED,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-111 in Gasabo
+REC-0306,MTR-116,Gasabo,Remera,2026-10-19,2026-10-22,266.24,50137,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-116 in Gasabo
+REC-0307,MTR-141,Nyarugenge,Nyamirambo,2026-11-04,2026-11-06,278.64,48899,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-141 in Nyarugenge
+REC-0308,MTR-130,Nyarugenge,Muhima,2026-11-24,2026-11-25,376.97,112313,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-130 in Nyarugenge ; verify pressure
+REC-0309,MTR-118,Kicukiro,Gikondo,2026-11-21,2026-11-24,410.13,128232,CRITICAL,ESCALATED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-118 in Kicukiro
+REC-0310,MTR-141,Nyarugenge,Muhima,2026-11-11,2026-11-12,418.22,174382,CRITICAL,ESCALATED,INSP-05,Field Technician,valve_check,Audit check for MTR-141 in Nyarugenge
+REC-0311,MTR-141,Kicukiro,Gikondo,2026-11-25,2026-11-28,362.43,113546,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-141 in Kicukiro
+REC-0312,MTR-135,Gasabo,Kacyiru,2026-11-27,2026-11-28,181.03,"32,672 RWF",MODERATE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-135 in Gasabo
+REC-0313,MTR-109,Nyarugenge,Nyamirambo,2026-11-27,2026-11-27,336.97,"113,228 RWF",CRITICAL,ESCALATED,INSP-04,Meter Specialist,valve_check,Audit check for MTR-109 in Nyarugenge
+REC-0314,MTR-150,Nyarugenge,Nyamirambo,2026-11-25,2026-11-28,257.28,"59,461 RWF",MODERATE,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-150 in Nyarugenge
+REC-0315,MTR-108,Gasabo,Kimironko,2026-10-25,2026-10-28,261.60,52129,MODERATE,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-108 in Gasabo ; verify pressure
+REC-0316,MTR-103,Gasabo,Remera,2026-10-12,2026-10-16,411.97,"117,035 RWF",CRITICAL,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-103 in Gasabo
+REC-0317,MTR-130,Gasabo,Kimironko,2026-11-10,2026-11-11,283.45,82338,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-130 in Gasabo
+REC-0318,MTR-127,Gasabo,Kacyiru,2026-11-20,2026-11-22,379.80,132606,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-127 in Gasabo
+REC-0319,MTR-109,Nyarugenge,Nyamirambo,2026-11-20,2026-11-21,240.27,42636,MODERATE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-109 in Nyarugenge
+REC-0320,MTR-143,Nyarugenge,Nyamirambo,2026-10-07,2026-10-07,418.89,167496,CRITICAL,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-143 in Nyarugenge
+REC-0321,MTR-119,Gasabo,Kacyiru,2026-10-28,2026-10-28,360.62,105080,CRITICAL,ESCALATED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-119 in Gasabo
+REC-0322,MTR-109,Gasabo,Kimironko,2026-10-01,2026-10-04,337.77,97193,,,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-109 in Gasabo ; verify pressure
+REC-0323,MTR-111,Nyarugenge,Muhima,2026-11-28,2026-11-28,233.39,38044,MODERATE,OPEN,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-111 in Nyarugenge
+REC-0324,MTR-122,Nyarugenge,Nyamirambo,2026-11-15,2026-11-18,231.55,59693,MODERATE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-122 in Nyarugenge
+REC-0325,MTR-145,Gasabo,Kimironko,2026-10-01,2026-10-02,84.04,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-145 in Gasabo
+REC-0326,MTR-101,Gasabo,Kacyiru,2026-10-21,2026-10-26,408.67,120517,CRITICAL,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-101 in Gasabo
+REC-0327,MTR-134,Nyarugenge,Muhima,2026-10-14,2026-10-19,298.69,118279,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-134 in Nyarugenge
+REC-0328,MTR-107,Nyarugenge,Nyamirambo,2026-10-04,2026-10-07,221.51,"39,436 RWF",MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-107 in Nyarugenge
+REC-0329,MTR-121,Gasabo,Kimironko,2026-11-17,2026-11-17,78.86,0,NONE,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-121 in Gasabo ; verify pressure
+REC-0330,MTR-146,Gasabo,Remera,2026-11-19,2026-11-20,85.98,11638,MINOR,OPEN,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-146 in Gasabo
+REC-0331,MTR-111,Kicukiro,Niboye,2026-10-22,2026-10-23,33.57,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-111 in Kicukiro
+REC-0332,MTR-136,Kicukiro,Gikondo,2026-11-16,2026-11-21,342.91,"113,774 RWF",CRITICAL,OPEN,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-136 in Kicukiro
+REC-0333,MTR-137,Gasabo,Kimironko,2026-10-23,2026-10-25,82.67,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-137 in Gasabo
+REC-0334,MTR-141,Nyarugenge,Muhima,,2026-11-05,293.48,98333,CRITICAL,ESCALATED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-141 in Nyarugenge
+REC-0335,MTR-115,Gasabo,Kacyiru,2026-11-19,2026-11-21,228.06,42675,MODERATE,OPEN,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-115 in Gasabo
+REC-0336,MTR-118,Gasabo,Kacyiru,2026-11-01,2026-11-01,412.20,134516,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-118 in Gasabo ; verify pressure
+REC-0337,MTR-109,Kicukiro,Gikondo,2026-10-22,2026-10-27,32.63,3624,MINOR,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-109 in Kicukiro
+REC-0338,MTR-110,Kicukiro,Gikondo,2026-10-12,2026-10-15,41.94,"4,736 RWF",MINOR,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-110 in Kicukiro
+REC-0339,MTR-140,Nyarugenge,Muhima,2026-10-09,2026-10-12,306.49,105007,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-140 in Nyarugenge
+REC-0340,MTR-132,Gasabo,Kacyiru,2026-10-11,2026-10-11,144.50,0,NONE,COMPLETED,INSP-04,Meter Specialist,valve_check,Audit check for MTR-132 in Gasabo
+REC-0341,MTR-111,Gasabo,Kacyiru,2026-10-02,2026-10-02,-19.16,0,MINOR,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-111 in Gasabo
+REC-0342,MTR-134,Gasabo,Remera,2026-10-11,2026-10-14,279.41,"54,004 RWF",MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-134 in Gasabo
+REC-0343,MTR-129,Kicukiro,Niboye,2026-11-11,2026-11-15,141.16,"12,953 RWF",MINOR,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-129 in Kicukiro ; verify pressure
+REC-0344,MTR-129,Kicukiro,Gikondo,2026-10-22,2026-10-25,218.47,54064,MODERATE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-129 in Kicukiro
+REC-0345,MTR-106,Kicukiro,Gikondo,2026-11-10,2026-11-13,376.45,143749,CRITICAL,ESCALATED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-106 in Kicukiro
+REC-0346,MTR-114,Gasabo,Kacyiru,,2026-11-28,253.77,"63,460 RWF",MODERATE,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-114 in Gasabo
+REC-0347,MTR-101,Gasabo,Remera,2026-10-03,2026-10-05,333.04,136839,CRITICAL,ESCALATED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-101 in Gasabo
+REC-0348,MTR-122,Nyarugenge,Muhima,2026-11-12,2026-11-17,393.12,121849,CRITICAL,OPEN,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-122 in Nyarugenge
+REC-0349,MTR-125,Gasabo,Remera,2026-11-12,2026-11-12,366.38,"102,875 RWF",CRITICAL,OPEN,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-125 in Gasabo
+REC-0350,MTR-106,Nyarugenge,Muhima,2026-10-06,2026-10-09,128.22,17362,MINOR,OPEN,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-106 in Nyarugenge ; verify pressure
+REC-0351,MTR-118,Nyarugenge,Nyamirambo,2026-11-23,2026-11-25,194.53,44210,MODERATE,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-118 in Nyarugenge
+REC-0352,MTR-146,Kicukiro,Niboye,,2026-10-12,106.14,13875,MINOR,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-146 in Kicukiro
+REC-0353,MTR-113,Kicukiro,Gikondo,2026-10-16,2026-10-17,266.56,59470,MODERATE,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-113 in Kicukiro
+REC-0354,MTR-110,Kicukiro,Niboye,2026-10-17,2026-10-19,331.88,126113,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-110 in Kicukiro
+REC-0355,MTR-122,Kicukiro,Gikondo,2026-11-08,2026-11-11,46.26,"3,866 RWF",MINOR,COMPLETED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-122 in Kicukiro
+REC-0356,MTR-105,Nyarugenge,Muhima,2026-10-01,2026-10-06,204.64,36682,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-105 in Nyarugenge
+REC-0357,MTR-128,Nyarugenge,Muhima,2026-11-24,2026-11-28,192.85,40136,MODERATE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-128 in Nyarugenge ; verify pressure
+REC-0358,MTR-132,Kicukiro,Niboye,2026-10-18,2026-10-22,388.65,141509,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,valve_check,Audit check for MTR-132 in Kicukiro
+REC-0359,MTR-114,Gasabo,Kimironko,2026-10-03,2026-10-04,139.37,0,NONE,COMPLETED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-114 in Gasabo
+REC-0360,MTR-125,Nyarugenge,Muhima,2026-10-05,2026-10-06,416.98,136386,CRITICAL,ESCALATED,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-125 in Nyarugenge
+REC-0361,MTR-134,Gasabo,Remera,2026-10-21,2026-10-25,370.28,115180,CRITICAL,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-134 in Gasabo
+REC-0362,MTR-144,Nyarugenge,Nyamirambo,2026-11-09,2026-11-10,184.27,33420,MODERATE,OPEN,INSP-01,Leak Auditor,valve_check,Audit check for MTR-144 in Nyarugenge
+REC-0363,MTR-127,Nyarugenge,Muhima,2026-10-25,2026-10-27,211.06,48959,MODERATE,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-127 in Nyarugenge
+REC-0364,MTR-132,Gasabo,Kimironko,2026-11-28,2026-11-28,61.58,0,NONE,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-132 in Gasabo ; verify pressure
+REC-0365,MTR-150,Kicukiro,Gikondo,2026-11-02,2026-11-04,50.87,6695,MINOR,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-150 in Kicukiro
+REC-0366,MTR-127,Nyarugenge,Nyamirambo,2026-10-26,2026-10-28,257.37,66401,MODERATE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-127 in Nyarugenge
+REC-0367,MTR-129,Kicukiro,Gikondo,2026-10-04,2026-10-08,163.55,37126,MODERATE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-129 in Kicukiro
+REC-0368,MTR-138,Gasabo,Kimironko,2026-11-19,2026-11-20,218.63,53915,MODERATE,COMPLETED,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-138 in Gasabo
+REC-0369,MTR-116,Gasabo,Kimironko,2026-10-06,2026-10-07,217.76,33561,MODERATE,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-116 in Gasabo
+REC-0370,MTR-135,Nyarugenge,Nyamirambo,2026-10-25,2026-10-28,155.23,20550,MINOR,COMPLETED,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-135 in Nyarugenge
+REC-0371,MTR-126,Gasabo,Kimironko,2026-10-07,2026-10-08,290.53,87779,CRITICAL,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-126 in Gasabo ; verify pressure
+REC-0372,MTR-123,Nyarugenge,Nyamirambo,2026-11-17,2026-11-22,55.81,0,NONE,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-123 in Nyarugenge
+REC-0373,MTR-125,Gasabo,Remera,2026-10-26,2026-10-28,409.69,"125,395 RWF",CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-125 in Gasabo
+REC-0374,MTR-127,Kicukiro,Gikondo,2026-11-02,2026-11-07,12.84,1181,MINOR,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-127 in Kicukiro
+REC-0375,MTR-136,Nyarugenge,Muhima,2026-10-13,2026-10-15,233.08,43352,MODERATE,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-136 in Nyarugenge
+REC-0376,MTR-107,Nyarugenge,Nyamirambo,2026-10-14,2026-10-18,283.94,101099,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-107 in Nyarugenge
+REC-0377,MTR-129,Gasabo,Kimironko,2026-11-18,2026-11-18,351.15,143808,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-129 in Gasabo
+REC-0378,MTR-136,Kicukiro,Niboye,2026-10-10,2026-10-10,125.48,12946,MINOR,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-136 in Kicukiro ; verify pressure
+REC-0379,MTR-119,Kicukiro,Gikondo,2026-10-10,2026-10-15,64.30,7734,MINOR,OPEN,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-119 in Kicukiro
+REC-0380,MTR-123,Kicukiro,Gikondo,2026-10-27,2026-10-28,196.57,33810,MODERATE,IN_PROGRESS,INSP-02,Field Technician,valve_check,Audit check for MTR-123 in Kicukiro
+REC-0381,MTR-147,Kicukiro,Gikondo,2026-11-03,2026-11-03,345.09,128601,CRITICAL,ESCALATED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-147 in Kicukiro
+REC-0382,MTR-115,Nyarugenge,Nyamirambo,2026-11-14,2026-11-15,166.45,35265,MODERATE,OPEN,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-115 in Nyarugenge
+REC-0383,MTR-121,Nyarugenge,Nyamirambo,2026-11-23,2026-11-27,418.93,163991,,,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-121 in Nyarugenge
+REC-0384,MTR-149,Nyarugenge,Nyamirambo,2026-11-17,2026-11-18,120.43,0,NONE,COMPLETED,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-149 in Nyarugenge
+REC-0385,MTR-149,Nyarugenge,Muhima,2026-10-10,2026-10-10,77.38,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-149 in Nyarugenge ; verify pressure
+REC-0386,MTR-115,Gasabo,Remera,2026-11-23,2026-11-28,348.75,112751,CRITICAL,ESCALATED,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-115 in Gasabo
+REC-0387,MTR-150,Nyarugenge,Muhima,2026-11-28,2026-11-28,296.72,101275,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-150 in Nyarugenge
+REC-0388,MTR-147,Kicukiro,Gikondo,2026-11-13,2026-11-13,104.80,0,NONE,COMPLETED,INSP-02,Field Technician,valve_check,Audit check for MTR-147 in Kicukiro
+REC-0389,MTR-133,Kicukiro,Gikondo,2026-11-05,2026-11-07,238.79,56940,MODERATE,OPEN,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-133 in Kicukiro
+REC-0390,MTR-111,Kicukiro,Niboye,2026-11-12,2026-11-15,59.14,0,NONE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-111 in Kicukiro
+REC-0391,MTR-103,Gasabo,Kacyiru,2026-11-07,2026-11-07,228.56,39043,MODERATE,OPEN,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-103 in Gasabo
+REC-0392,MTR-105,Kicukiro,Niboye,2026-10-28,2026-10-28,238.22,50987,MODERATE,OPEN,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-105 in Kicukiro ; verify pressure
+REC-0393,MTR-113,Gasabo,Remera,2026-11-02,2026-11-05,150.09,0,NONE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-113 in Gasabo
+REC-0394,MTR-118,Gasabo,Remera,2026-10-02,2026-10-07,159.00,12770,MINOR,OPEN,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-118 in Gasabo
+REC-0395,MTR-104,Gasabo,Kimironko,2026-11-09,2026-11-13,162.78,30849,MODERATE,COMPLETED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-104 in Gasabo
+REC-0396,MTR-137,Nyarugenge,Muhima,2026-11-15,2026-11-20,131.11,10702,MINOR,COMPLETED,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-137 in Nyarugenge
+REC-0397,MTR-125,Kicukiro,Gikondo,2026-10-13,2026-10-14,75.23,0,NONE,COMPLETED,INSP-02,Field Technician,valve_check,Audit check for MTR-125 in Kicukiro
+REC-0398,MTR-143,Nyarugenge,Muhima,2026-10-08,2026-10-11,376.94,"123,109 RWF",CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-143 in Nyarugenge
+REC-0399,MTR-127,Gasabo,Kacyiru,2026-10-25,2026-10-28,98.00,8601,MINOR,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-127 in Gasabo ; verify pressure
+REC-0400,MTR-144,Kicukiro,Gikondo,2026-10-06,2026-10-07,120.28,13635,MINOR,OPEN,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-144 in Kicukiro
+REC-0401,MTR-123,Kicukiro,Gikondo,2026-11-24,2026-11-28,144.50,0,NONE,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-123 in Kicukiro
+REC-0402,MTR-117,Kicukiro,Gikondo,2026-10-06,2026-10-09,296.22,98152,CRITICAL,ESCALATED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-117 in Kicukiro
+REC-0403,MTR-114,Kicukiro,Gikondo,2026-10-22,2026-10-23,127.52,0 RWF,NONE,COMPLETED,INSP-02,Field Technician,valve_check,Audit check for MTR-114 in Kicukiro
+REC-0404,MTR-102,Kicukiro,Niboye,2026-10-22,2026-10-25,244.46,44428,MODERATE,OPEN,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-102 in Kicukiro
+REC-0405,MTR-124,Nyarugenge,Muhima,2026-11-11,2026-11-12,68.97,0,NONE,COMPLETED,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-124 in Nyarugenge
+REC-0406,MTR-104,Nyarugenge,Nyamirambo,2026-11-05,2026-11-02,219.04,44704,MODERATE,OPEN,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-104 in Nyarugenge ; verify pressure
+REC-0407,MTR-130,Gasabo,Remera,2026-10-22,2026-10-24,103.93,0 RWF,NONE,COMPLETED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-130 in Gasabo
+REC-0408,MTR-119,Kicukiro,Niboye,,2026-11-13,320.17,108066,CRITICAL,ESCALATED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-119 in Kicukiro
+REC-0409,MTR-129,Gasabo,Kacyiru,2026-11-20,2026-11-23,231.55,50454,MODERATE,OPEN,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-129 in Gasabo
+REC-0410,MTR-112,Kicukiro,Gikondo,2026-10-11,2026-10-15,405.30,141853,CRITICAL,ESCALATED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-112 in Kicukiro
+REC-0411,MTR-138,Kicukiro,Gikondo,2026-11-22,2026-11-23,105.09,0,NONE,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-138 in Kicukiro
+REC-0412,MTR-122,Kicukiro,Gikondo,2026-11-20,2026-11-25,329.84,113000,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-122 in Kicukiro
+REC-0413,MTR-141,Kicukiro,Niboye,2026-10-22,2026-10-25,284.04,84131,CRITICAL,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-141 in Kicukiro ; verify pressure
+REC-0414,MTR-132,Gasabo,Kacyiru,2026-10-26,2026-10-28,125.40,0 RWF,NONE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-132 in Gasabo
+REC-0415,MTR-147,Gasabo,Kacyiru,2026-10-28,2026-10-28,236.31,53496,MODERATE,IN_PROGRESS,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-147 in Gasabo
+REC-0416,MTR-115,Nyarugenge,Muhima,2026-11-07,2026-11-10,362.27,"106,742 RWF",CRITICAL,OPEN,INSP-06,Leak Auditor,meter_recalibration,Audit check for MTR-115 in Nyarugenge
+REC-0417,MTR-111,Nyarugenge,Muhima,2026-10-20,2026-10-20,409.26,169829,CRITICAL,ESCALATED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-111 in Nyarugenge
+REC-0418,MTR-103,Nyarugenge,Nyamirambo,2026-10-23,2026-10-27,290.50,117984,CRITICAL,ESCALATED,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-103 in Nyarugenge
+REC-0419,MTR-103,Nyarugenge,Nyamirambo,2026-11-27,2026-11-28,71.80,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-103 in Nyarugenge
+REC-0420,MTR-128,Nyarugenge,Muhima,2026-10-04,2026-10-07,77.60,"10,120 RWF",MINOR,OPEN,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-128 in Nyarugenge ; verify pressure
+REC-0421,MTR-101,Nyarugenge,Muhima,2026-10-24,2026-10-28,397.01,117652,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-101 in Nyarugenge
+REC-0422,MTR-147,Nyarugenge,Muhima,2026-11-18,2026-11-21,353.48,148166,CRITICAL,ESCALATED,INSP-02,Field Technician,valve_check,Audit check for MTR-147 in Nyarugenge
+REC-0423,MTR-129,Kicukiro,Niboye,2026-10-20,2026-10-22,249.81,38068,MODERATE,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-129 in Kicukiro
+REC-0424,MTR-117,Gasabo,Remera,2026-11-11,2026-11-12,83.47,0 RWF,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-117 in Gasabo
+REC-0425,MTR-101,Nyarugenge,Muhima,2026-11-22,2026-11-25,339.46,131964,CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,valve_check,Audit check for MTR-101 in Nyarugenge
+REC-0426,MTR-128,Nyarugenge,Nyamirambo,2026-11-21,2026-11-22,263.88,40518,MODERATE,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-128 in Nyarugenge
+REC-0427,MTR-104,Kicukiro,Gikondo,2026-11-02,2026-11-06,402.27,123521,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-104 in Kicukiro ; verify pressure
+REC-0428,MTR-150,Nyarugenge,Muhima,,2026-11-19,309.25,93344,CRITICAL,OPEN,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-150 in Nyarugenge
+REC-0429,MTR-149,Gasabo,Remera,2026-11-19,2026-11-19,388.76,152287,CRITICAL,IN_PROGRESS,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-149 in Gasabo
+REC-0430,MTR-127,Gasabo,Kimironko,2026-10-09,2026-10-09,380.68,150217,CRITICAL,ESCALATED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-127 in Gasabo
+REC-0431,MTR-105,Kicukiro,Niboye,2026-11-02,2026-11-02,77.88,7512,MINOR,COMPLETED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-105 in Kicukiro
+REC-0432,MTR-124,Nyarugenge,Muhima,2026-11-20,2026-11-23,270.25,63390,,,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-124 in Nyarugenge
+REC-0433,MTR-150,Gasabo,Kimironko,2026-10-25,2026-10-28,295.07,113805,CRITICAL,ESCALATED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-150 in Gasabo
+REC-0434,MTR-107,Gasabo,Remera,2026-10-01,2026-10-04,402.28,160926,CRITICAL,ESCALATED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-107 in Gasabo ; verify pressure
+REC-0435,MTR-128,Kicukiro,Niboye,2026-10-28,2026-10-28,203.29,52751,MODERATE,IN_PROGRESS,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-128 in Kicukiro
+REC-0436,MTR-101,Kicukiro,Niboye,2026-10-12,2026-10-13,105.68,13562,MINOR,OPEN,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-101 in Kicukiro
+REC-0437,MTR-136,Gasabo,Remera,2026-11-05,2026-11-06,34.75,4627,MINOR,OPEN,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-136 in Gasabo
+REC-0438,MTR-143,Kicukiro,Niboye,2026-10-13,2026-10-17,77.54,6611,MINOR,OPEN,INSP-05,Field Technician,valve_check,Audit check for MTR-143 in Kicukiro
+REC-0439,MTR-113,Nyarugenge,Muhima,2026-11-21,2026-11-23,146.20,11881,MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-113 in Nyarugenge
+REC-0440,MTR-147,Gasabo,Remera,2026-11-27,2026-11-28,37.33,0,NONE,COMPLETED,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-147 in Gasabo
+REC-0441,MTR-122,Nyarugenge,Muhima,2026-11-06,2026-11-10,113.78,0,NONE,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-122 in Nyarugenge ; verify pressure
+REC-0442,MTR-128,Gasabo,Remera,2026-10-09,2026-10-10,303.71,95882,CRITICAL,ESCALATED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-128 in Gasabo
+REC-0443,MTR-134,Gasabo,Kacyiru,2026-10-19,2026-10-22,147.43,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-134 in Gasabo
+REC-0444,MTR-135,Kicukiro,Gikondo,2026-10-15,2026-10-20,176.73,27708,MODERATE,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-135 in Kicukiro
+REC-0445,MTR-112,Nyarugenge,Muhima,2026-10-18,2026-10-22,71.49,9635,MINOR,OPEN,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-112 in Nyarugenge
+REC-0446,MTR-136,Gasabo,Remera,2026-11-03,2026-11-05,413.94,119278,CRITICAL,ESCALATED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-136 in Gasabo
+REC-0447,MTR-144,Nyarugenge,Muhima,2026-10-12,2026-10-17,345.38,105476,CRITICAL,IN_PROGRESS,INSP-06,Leak Auditor,valve_check,Audit check for MTR-144 in Nyarugenge
+REC-0448,MTR-122,Kicukiro,Gikondo,2026-10-06,2026-10-07,381.70,142652,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-122 in Kicukiro ; verify pressure
+REC-0449,MTR-138,Gasabo,Kimironko,2026-10-07,2026-10-09,266.45,"62,071 RWF",MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-138 in Gasabo
+REC-0450,MTR-146,Nyarugenge,Nyamirambo,2026-11-16,2026-11-20,340.96,95571,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-146 in Nyarugenge
+REC-0451,MTR-129,Nyarugenge,Nyamirambo,2026-11-15,2026-11-19,352.96,109505,CRITICAL,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-129 in Nyarugenge
+REC-0452,MTR-134,Nyarugenge,Muhima,,2026-11-11,48.59,4023,MINOR,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-134 in Nyarugenge
+REC-0453,MTR-125,Gasabo,Kimironko,2026-10-17,2026-10-17,251.87,61002,MODERATE,OPEN,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-125 in Gasabo
+REC-0454,MTR-115,Kicukiro,Gikondo,,2026-11-21,147.03,0,NONE,COMPLETED,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-115 in Kicukiro
+REC-0455,MTR-104,Gasabo,Kimironko,2026-10-14,2026-10-14,77.61,0 RWF,NONE,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-104 in Gasabo ; verify pressure
+REC-0456,MTR-141,Gasabo,Kimironko,2026-10-19,2026-10-20,284.64,118341,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-141 in Gasabo
+REC-0457,MTR-111,Kicukiro,Gikondo,2026-11-08,2026-11-08,42.71,4945,,,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-111 in Kicukiro
+REC-0458,MTR-110,Kicukiro,Gikondo,2026-10-21,2026-10-21,341.70,115807,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-110 in Kicukiro
+REC-0459,MTR-105,Kicukiro,Niboye,2026-11-19,2026-11-23,322.57,93096,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-105 in Kicukiro
+REC-0460,MTR-138,Gasabo,Kacyiru,2026-11-10,2026-11-13,371.13,117148,CRITICAL,ESCALATED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-138 in Gasabo
+REC-0461,MTR-113,Gasabo,Remera,2026-10-02,2026-10-06,334.15,126743,CRITICAL,OPEN,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-113 in Gasabo
+REC-0462,MTR-148,Nyarugenge,Nyamirambo,2026-10-18,2026-10-22,49.06,0,NONE,COMPLETED,INSP-02,Field Technician,valve_check,Audit check for MTR-148 in Nyarugenge ; verify pressure
+REC-0463,MTR-101,Nyarugenge,Nyamirambo,2026-11-16,2026-11-21,202.42,32562,MODERATE,OPEN,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-101 in Nyarugenge
+REC-0464,MTR-135,Gasabo,Kimironko,2026-10-26,2026-10-28,245.88,56917,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-135 in Gasabo
+REC-0465,MTR-140,Gasabo,Kacyiru,2026-11-13,2026-11-17,194.43,"40,421 RWF",MODERATE,COMPLETED,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-140 in Gasabo
+REC-0466,MTR-147,Kicukiro,Gikondo,2026-11-07,2026-11-09,177.74,28987,MODERATE,OPEN,INSP-04,Meter Specialist,valve_check,Audit check for MTR-147 in Kicukiro
+REC-0467,MTR-133,Kicukiro,Niboye,2026-11-28,2026-11-28,231.19,47602,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-133 in Kicukiro
+REC-0468,MTR-123,Kicukiro,Niboye,2026-10-13,2026-10-17,334.51,111497,CRITICAL,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-123 in Kicukiro
+REC-0469,MTR-142,Gasabo,Kimironko,2026-10-09,2026-10-14,310.68,"116,648 RWF",CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-142 in Gasabo ; verify pressure
+REC-0470,MTR-133,Kicukiro,Niboye,2026-10-11,2026-10-14,381.41,149016,CRITICAL,OPEN,INSP-01,Leak Auditor,meter_recalibration,Audit check for MTR-133 in Kicukiro
+REC-0471,MTR-139,Nyarugenge,Nyamirambo,2026-10-04,2026-10-06,202.10,37279,MODERATE,OPEN,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-139 in Nyarugenge
+REC-0472,MTR-121,Nyarugenge,Nyamirambo,2026-11-26,2026-11-28,100.49,13745,MINOR,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-121 in Nyarugenge
+REC-0473,MTR-132,Gasabo,Kacyiru,2026-10-19,2026-10-24,149.83,"16,309 RWF",MINOR,COMPLETED,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-132 in Gasabo
+REC-0474,MTR-137,Gasabo,Kacyiru,2026-11-03,2026-11-04,134.55,15930,MINOR,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-137 in Gasabo
+REC-0475,MTR-120,Nyarugenge,Muhima,2026-11-24,2026-11-26,306.75,113963,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-120 in Nyarugenge
+REC-0476,MTR-119,Gasabo,Kacyiru,2026-11-21,2026-11-24,241.02,"43,737 RWF",MODERATE,OPEN,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-119 in Gasabo ; verify pressure
+REC-0477,MTR-115,Gasabo,Remera,2026-10-14,2026-10-17,277.89,71352,MODERATE,IN_PROGRESS,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-115 in Gasabo
+REC-0478,MTR-137,Nyarugenge,Nyamirambo,2026-10-03,2026-10-07,79.26,6800,MINOR,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-137 in Nyarugenge
+REC-0479,MTR-101,Gasabo,Remera,2026-11-09,2026-11-09,318.19,106671,CRITICAL,ESCALATED,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-101 in Gasabo
+REC-0480,MTR-135,Kicukiro,Niboye,2026-11-26,2026-11-28,116.97,10790,MINOR,COMPLETED,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-135 in Kicukiro
+REC-0481,MTR-144,Gasabo,Kimironko,2026-10-25,2026-10-26,151.22,18223,MINOR,COMPLETED,INSP-05,Field Technician,valve_check,Audit check for MTR-144 in Gasabo
+REC-0482,MTR-119,Gasabo,Kacyiru,2026-10-19,2026-10-23,64.65,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-119 in Gasabo
+REC-0483,MTR-110,Kicukiro,Niboye,2026-11-02,2026-11-06,186.49,29041,MODERATE,IN_PROGRESS,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-110 in Kicukiro ; verify pressure
+REC-0484,MTR-139,Gasabo,Kimironko,2026-10-05,2026-10-10,326.71,117775,CRITICAL,IN_PROGRESS,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-139 in Gasabo
+REC-0485,MTR-122,Gasabo,Kacyiru,2026-11-07,2026-11-09,209.60,47488,MODERATE,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-122 in Gasabo
+REC-0486,MTR-126,Gasabo,Kimironko,2026-11-26,2026-11-26,26.54,2507,MINOR,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-126 in Gasabo
+REC-0487,MTR-145,Nyarugenge,Muhima,2026-11-08,2026-11-09,193.42,29907,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-145 in Nyarugenge
+REC-0488,MTR-135,Kicukiro,Gikondo,2026-11-15,2026-11-19,190.45,49314,MODERATE,OPEN,INSP-02,Field Technician,valve_check,Audit check for MTR-135 in Kicukiro
+REC-0489,MTR-113,Nyarugenge,Nyamirambo,2026-11-08,2026-11-11,121.72,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-113 in Nyarugenge
+REC-0490,MTR-136,Nyarugenge,Nyamirambo,2026-11-26,2026-11-28,180.82,"41,752 RWF",MODERATE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-136 in Nyarugenge ; verify pressure
+REC-0491,MTR-120,Kicukiro,Niboye,2026-11-03,2026-11-06,230.85,46532,MODERATE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-120 in Kicukiro
+REC-0492,MTR-136,Nyarugenge,Nyamirambo,2026-11-27,2026-11-27,30.47,0,NONE,COMPLETED,INSP-06,Leak Auditor,pressure_zone_balance,Audit check for MTR-136 in Nyarugenge
+REC-0493,MTR-126,Nyarugenge,Muhima,2026-11-02,2026-11-07,335.97,"134,692 RWF",CRITICAL,OPEN,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-126 in Nyarugenge
+REC-0494,MTR-150,Kicukiro,Niboye,2026-11-13,2026-11-14,26.48,3572,MINOR,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-150 in Kicukiro
+REC-0495,MTR-106,Kicukiro,Niboye,2026-11-07,2026-11-09,124.46,11074,MINOR,OPEN,INSP-05,Field Technician,pressure_zone_balance,Audit check for MTR-106 in Kicukiro
+REC-0496,MTR-148,Kicukiro,Gikondo,2026-10-03,2026-10-07,151.29,18786,MINOR,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-148 in Kicukiro
+REC-0497,MTR-120,Gasabo,Kimironko,2026-11-01,2026-11-04,266.07,47102,MODERATE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-120 in Gasabo ; verify pressure
+REC-0498,MTR-110,Gasabo,Remera,2026-10-11,2026-10-12,72.19,0,NONE,COMPLETED,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-110 in Gasabo
+REC-0499,MTR-101,Gasabo,Kacyiru,2026-11-12,2026-11-13,97.29,12010,MINOR,OPEN,INSP-04,Meter Specialist,pipe_segment_replace,Audit check for MTR-101 in Gasabo
+REC-0500,MTR-114,Nyarugenge,Nyamirambo,2026-11-06,2026-11-07,139.14,0,NONE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-114 in Nyarugenge
+REC-0501,MTR-114,Kicukiro,Gikondo,2026-10-01,2026-10-04,144.00,0,NONE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-114 in Kicukiro
+REC-0502,MTR-120,Kicukiro,Gikondo,2026-11-27,2026-11-28,120.62,0,NONE,COMPLETED,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-120 in Kicukiro
+REC-0503,MTR-105,Nyarugenge,Muhima,2026-11-12,2026-11-12,224.00,45794,MODERATE,COMPLETED,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-105 in Nyarugenge
+REC-0504,MTR-107,Kicukiro,Niboye,2026-11-22,2026-11-26,262.10,63856,MODERATE,COMPLETED,INSP-02,Field Technician,pipe_segment_replace,Audit check for MTR-107 in Kicukiro ; verify pressure
+REC-0505,MTR-128,Kicukiro,Niboye,2026-10-05,2026-10-06,103.64,12079,MINOR,OPEN,INSP-06,Leak Auditor,valve_check,Audit check for MTR-128 in Kicukiro
+REC-0506,MTR-144,Kicukiro,Niboye,2026-10-02,2026-10-06,276.21,57553,MODERATE,COMPLETED,INSP-02,Field Technician,valve_check,Audit check for MTR-144 in Kicukiro
+REC-0507,MTR-139,Gasabo,Kimironko,2026-10-20,2026-10-23,53.08,0,NONE,COMPLETED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-139 in Gasabo
+REC-0508,MTR-144,Nyarugenge,Nyamirambo,2026-10-15,2026-10-15,355.85,132592,CRITICAL,OPEN,INSP-04,Meter Specialist,pressure_zone_balance,Audit check for MTR-144 in Nyarugenge
+REC-0509,MTR-113,Nyarugenge,Nyamirambo,2026-10-18,2026-10-19,94.47,0,NONE,COMPLETED,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-113 in Nyarugenge
+REC-0510,MTR-122,Gasabo,Remera,2026-11-17,2026-11-17,24.76,0,NONE,COMPLETED,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-122 in Gasabo
+REC-0511,MTR-101,Gasabo,Kimironko,2026-11-23,2026-11-27,198.72,33308,MODERATE,OPEN,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-101 in Gasabo ; verify pressure
+REC-0512,MTR-102,Nyarugenge,Nyamirambo,2026-10-06,2026-10-11,199.18,50968,MODERATE,OPEN,INSP-03,Senior Leak Lead,meter_tamper_inspection,Audit check for MTR-102 in Nyarugenge
+REC-0513,MTR-135,Gasabo,Kacyiru,2026-11-25,2026-11-26,40.13,0,NONE,COMPLETED,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-135 in Gasabo
+REC-0514,MTR-109,Nyarugenge,Nyamirambo,2026-11-12,2026-11-13,232.47,56505,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-109 in Nyarugenge
+REC-0515,MTR-145,Nyarugenge,Nyamirambo,2026-11-04,2026-11-05,157.78,0,NONE,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-145 in Nyarugenge
+REC-0516,MTR-129,Gasabo,Kimironko,2026-10-05,2026-10-05,372.93,140696,CRITICAL,ESCALATED,INSP-01,Leak Auditor,minor_leak_repair,Audit check for MTR-129 in Gasabo
+REC-0517,MTR-103,Gasabo,Remera,2026-11-21,2026-11-26,329.73,132938,CRITICAL,OPEN,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-103 in Gasabo
+REC-0518,MTR-142,Gasabo,Kimironko,2026-10-01,2026-10-06,284.96,118475,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-142 in Gasabo ; verify pressure
+REC-0519,MTR-132,Nyarugenge,Nyamirambo,2026-10-12,2026-10-15,166.23,33158,MODERATE,COMPLETED,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-132 in Nyarugenge
+REC-0520,MTR-109,Gasabo,Kacyiru,2026-11-06,2026-11-09,321.89,121474,CRITICAL,IN_PROGRESS,INSP-02,Field Technician,minor_leak_repair,Audit check for MTR-109 in Gasabo
+REC-0521,MTR-131,Gasabo,Remera,2026-11-15,2026-11-19,186.00,43880,MODERATE,OPEN,INSP-01,Leak Auditor,meter_tamper_inspection,Audit check for MTR-131 in Gasabo
+REC-0522,MTR-145,Gasabo,Remera,2026-10-12,2026-10-12,122.56,11204,MINOR,COMPLETED,INSP-05,Field Technician,meter_recalibration,Audit check for MTR-145 in Gasabo
+REC-0523,MTR-104,Kicukiro,Niboye,2026-11-15,2026-11-15,207.79,37974,MODERATE,OPEN,INSP-05,Field Technician,pipe_segment_replace,Audit check for MTR-104 in Kicukiro
+REC-0524,MTR-149,Nyarugenge,Nyamirambo,2026-11-11,2026-11-11,220.40,39893,MODERATE,COMPLETED,INSP-01,Leak Auditor,valve_check,Audit check for MTR-149 in Nyarugenge
+REC-0525,MTR-127,Gasabo,Kimironko,2026-10-04,2026-10-08,247.72,48833,MODERATE,COMPLETED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-127 in Gasabo ; verify pressure
+REC-0526,MTR-134,Kicukiro,Gikondo,2026-11-03,2026-11-03,76.91,6785,MINOR,COMPLETED,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-134 in Kicukiro
+REC-0527,MTR-116,Gasabo,Kacyiru,2026-10-25,2026-10-28,412.68,142824,CRITICAL,ESCALATED,INSP-06,Leak Auditor,valve_check,Audit check for MTR-116 in Gasabo
+REC-0528,MTR-127,Nyarugenge,Nyamirambo,2026-10-05,2026-10-05,150.69,14023,MINOR,OPEN,INSP-01,Leak Auditor,pipe_segment_replace,Audit check for MTR-127 in Nyarugenge
+REC-0529,MTR-147,Gasabo,Kimironko,2026-11-28,2026-11-28,305.81,95138,CRITICAL,IN_PROGRESS,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-147 in Gasabo
+REC-0530,MTR-137,Nyarugenge,Nyamirambo,2026-11-20,2026-11-24,223.25,36854,MODERATE,COMPLETED,INSP-06,Leak Auditor,pipe_segment_replace,Audit check for MTR-137 in Nyarugenge
+REC-0531,MTR-145,Kicukiro,Gikondo,2026-11-23,2026-11-27,294.57,91029,CRITICAL,OPEN,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-145 in Kicukiro
+REC-0532,MTR-137,Nyarugenge,Nyamirambo,2026-10-09,2026-10-11,402.02,116476,CRITICAL,ESCALATED,INSP-02,Field Technician,meter_recalibration,Audit check for MTR-137 in Nyarugenge ; verify pressure
+REC-0533,MTR-119,Nyarugenge,Nyamirambo,2026-10-22,2026-10-25,170.17,34192,MODERATE,IN_PROGRESS,INSP-03,Senior Leak Lead,valve_check,Audit check for MTR-119 in Nyarugenge
+REC-0534,MTR-120,Nyarugenge,Muhima,2026-10-26,2026-10-28,398.24,158573,CRITICAL,OPEN,INSP-03,Senior Leak Lead,minor_leak_repair,Audit check for MTR-120 in Nyarugenge
+REC-0535,MTR-114,Gasabo,Kacyiru,2026-10-17,2026-10-18,373.42,148069,CRITICAL,OPEN,INSP-05,Field Technician,minor_leak_repair,Audit check for MTR-114 in Gasabo
+REC-0536,MTR-137,Nyarugenge,Muhima,2026-11-03,2026-11-08,346.44,100360,CRITICAL,OPEN,INSP-03,Senior Leak Lead,pipe_segment_replace,Audit check for MTR-137 in Nyarugenge
+REC-0537,MTR-136,Kicukiro,Niboye,2026-10-20,2026-10-25,82.72,0,NONE,COMPLETED,INSP-04,Meter Specialist,meter_recalibration,Audit check for MTR-136 in Kicukiro
+REC-0538,MTR-135,Kicukiro,Niboye,2026-11-15,2026-11-15,254.59,55830,MODERATE,COMPLETED,INSP-04,Meter Specialist,minor_leak_repair,Audit check for MTR-135 in Kicukiro
+REC-0539,MTR-141,Kicukiro,Niboye,2026-11-13,2026-11-16,374.89,108867,CRITICAL,ESCALATED,INSP-06,Leak Auditor,minor_leak_repair,Audit check for MTR-141 in Kicukiro ; verify pressure
+REC-0540,MTR-109,Nyarugenge,Nyamirambo,2026-11-12,2026-11-12,216.90,55580,MODERATE,OPEN,INSP-06,Leak Auditor,meter_tamper_inspection,Audit check for MTR-109 in Nyarugenge
+REC-0541,MTR-123,Kicukiro,Gikondo,2026-10-27,2026-10-28,196.57,33810,MODERATE,IN_PROGRESS,INSP-02,Field Technician,valve_check,Audit check for MTR-123 in Kicukiro
+REC-0542,MTR-148,Nyarugenge,Nyamirambo,2026-11-18,2026-11-18,381.49,115044,CRITICAL,OPEN,INSP-05,Field Technician,meter_tamper_inspection,Audit check for MTR-148 in Nyarugenge
+REC-0543,MTR-132,Gasabo,Kimironko,2026-11-28,2026-11-28,61.58,0,NONE,COMPLETED,INSP-02,Field Technician,meter_tamper_inspection,Audit check for MTR-132 in Gasabo ; verify pressure
+REC-0544,MTR-126,Gasabo,Kimironko,2026-10-07,2026-10-08,290.53,87779,CRITICAL,OPEN,INSP-01,Leak Auditor,pressure_zone_balance,Audit check for MTR-126 in Gasabo ; verify pressure
+REC-0545,MTR-118,Nyarugenge,Nyamirambo,2026-10-26,2026-10-23,401.22,143935,CRITICAL,IN_PROGRESS,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-118 in Nyarugenge
+REC-0546,MTR-111,Kicukiro,Gikondo,2026-11-08,2026-11-08,42.71,4945,,,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-111 in Kicukiro
+REC-0547,MTR-127,Kicukiro,Niboye,2026-11-25,2026-11-28,268.74,40385,MODERATE,OPEN,INSP-04,Meter Specialist,meter_tamper_inspection,Audit check for MTR-127 in Kicukiro
+REC-0548,MTR-116,Gasabo,Kimironko,2026-11-05,2026-11-08,300.58,"116,324 RWF",CRITICAL,ESCALATED,INSP-02,Field Technician,pressure_zone_balance,Audit check for MTR-116 in Gasabo
+REC-0549,MTR-137,Gasabo,Kimironko,2026-10-23,2026-10-25,82.67,0,NONE,COMPLETED,INSP-03,Senior Leak Lead,pressure_zone_balance,Audit check for MTR-137 in Gasabo
+REC-0550,MTR-150,Kicukiro,Gikondo,2026-11-02,2026-11-04,50.87,6695,MINOR,COMPLETED,INSP-03,Senior Leak Lead,meter_recalibration,Audit check for MTR-150 in Kicukiro
